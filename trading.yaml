@@ -8,6 +8,8 @@ payload:
   - PROCESS-NAME,NinjaTrader.exe
   - PROCESS-NAME,SierraChart_64.exe
   - PROCESS-NAME,OFT.Platform.exe
+  - PROCESS-NAME,OFT.PlatformX.exe
+  - DOMAIN-KEYWORD,PlatformX
   - PROCESS-NAME,Rithmic Trader Pro.exe
   - PROCESS-NAME,Bookmap.exe
   - PROCESS-NAME,daytrader64.exe
