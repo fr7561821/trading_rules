@@ -4,6 +4,7 @@
 # 注意：每行只写 TYPE,VALUE，不要写策略名
 payload:
   - DOMAIN-KEYWORD,rithmic
+  - DOMAIN-KEYWORD,metatrader
   - DOMAIN-KEYWORD,NinjaTrader
   - PROCESS-NAME,OFT.Platform.Updater.exe
   - PROCESS-NAME,NinjaTrader.exe
